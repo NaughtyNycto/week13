@@ -261,3 +261,36 @@ using namespace std;
 //     ptr();
 //     ptr2();
 // }
+
+/// Problem 16
+// void add(int a, int b) {
+//     cout << a + b << endl;
+// }
+//
+// void multip(int a, int b) {
+//     cout << a * b << endl;
+// }
+// int main() {
+//     void (*ptr)(int a, int b) = add;
+//     void (*ptr2)(int a, int b) = multip;
+//
+//     cout << "Enter two numbers: ";
+//     int a, b;
+//     cin >> a >> b;
+//
+//     cout << "Add -> 1" << endl;
+//     cout << "Multiply -> 2" << endl;
+//     int n;
+//     cin >> n;
+//
+//     if (n == 1) {
+//         ptr(a, b);
+//     } else if (n == 2) {
+//         ptr2(a, b);
+//     } else cout << "Invalid input" << endl;
+// }
+
+/// Problem 17
+int main() {
+
+}
