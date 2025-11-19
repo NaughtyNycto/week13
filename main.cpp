@@ -291,6 +291,39 @@ using namespace std;
 // }
 
 /// Problem 17
-int main() {
+// int add(int a, int b) {
+//     return a + b;
+// }
+//
+// int multiply(int a, int b) {
+//     return a * b;
+// }
+//
+// void calculate(int (*op)(int, int), int x, int y) {
+//     int result = op(x, y);
+//     cout << "Result: " << result << endl;
+// }
+//
+// int main() {
+//     calculate(add, 10, 10);
+//     calculate(multiply, 4, 5);
+// }
 
-}
+/// Problem 18
+// int add(int a, int b) {
+//     return a + b;
+// }
+//
+// int multiply(int a, int b) {
+//     return a * b;
+// }
+//
+// int main() {
+//     int (*ops[2])(int, int) = {add, multiply};
+//
+//     int choice;
+//     cin >> choice;
+//
+//     int x = 5, y = 3;
+//     cout << ops[choice - 1](x, y) << endl;
+// }
